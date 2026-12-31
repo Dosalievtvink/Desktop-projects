@@ -1,0 +1,157 @@
+body {
+
+    margin: 0;
+    padding: 20px;
+
+    background: #08111f;
+
+    font-family: Arial;
+
+    color: white;
+
+}
+
+
+h1 {
+
+    text-align: center;
+
+}
+
+
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+
+
+.card {
+
+    background: #111c30;
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    box-shadow: 0 0 20px #000;
+
+    text-align: center;
+
+    transition: .3s;
+
+}
+
+
+
+.card:hover {
+
+    transform: scale(1.05);
+
+}
+
+
+
+.card p {
+
+    font-size: 32px;
+
+    margin: 10px;
+
+    font-weight: bold;
+
+}
+
+
+
+.air {
+    border-left: 6px solid #00ff88;
+}
+
+
+.hum {
+    border-left: 6px solid #00ccff;
+}
+
+
+.water {
+    border-left: 6px solid #008cff;
+}
+
+
+.co2 {
+    border-left: 6px solid #ffee00;
+}
+
+
+.dust {
+    border-left: 6px solid #bb00ff;
+}
+
+
+.turb {
+    border-left: 6px solid #0066ff;
+}
+
+
+
+.charts {
+
+    margin-top: 30px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px;
+
+}
+
+
+
+.chartBox {
+
+    background: #111c30;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    height: 350px;
+
+}
+
+
+
+canvas {
+
+    width: 100% !important;
+
+    height: 280px !important;
+
+}
+
+
+
+@media(max-width:900px) {
+
+    .cards {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .charts {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
